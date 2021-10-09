@@ -12,3 +12,7 @@ Basic features include:
 - Arbitrary pattern chaining
 - 4 simultaneous channels (or 2 if that's too hard, or 1 if that's too hard. Probably just one at first.)
 - more
+
+## Basic roadmap/dev plan
+
+Since I also still need to implement MIDI in on the synthesizer, at first the sequencer will be built out as a separate project so that it can be tested on pre-existing midi instruments (Yamaha CS reface). Eventually the synth and sequencer code bases will be merged. If this is possible while maintaining acceptable performance, they will be merged on the Arduino platform, but if not will be ported to an RTOS. The current scan time of the synth program is ~500 microseconds. Up to a few ms is probably acceptable.
